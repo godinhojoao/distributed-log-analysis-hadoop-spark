@@ -1,0 +1,6 @@
+services:
+  hadoop:
+    build: .
+    container_name: hadoop
+    volumes:
+      - .:/work

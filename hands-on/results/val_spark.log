@@ -1,0 +1,541 @@
+26/12/01 23:36:21 INFO SparkContext: Running Spark version 3.5.3
+26/12/01 23:36:21 INFO SparkContext: OS info Linux, 6.6.114.1-microsoft-standard-WSL2, amd64
+26/12/01 23:36:21 INFO SparkContext: Java version 11.0.33.1
+26/12/01 23:36:21 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/01 23:36:22 INFO ResourceUtils: ==============================================================
+26/12/01 23:36:22 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/01 23:36:22 INFO ResourceUtils: ==============================================================
+26/12/01 23:36:22 INFO SparkContext: Submitted application: logs
+26/12/01 23:36:22 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/01 23:36:22 INFO ResourceProfile: Limiting resource is cpu
+26/12/01 23:36:22 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/01 23:36:22 INFO SecurityManager: Changing view acls to: root
+26/12/01 23:36:22 INFO SecurityManager: Changing modify acls to: root
+26/12/01 23:36:22 INFO SecurityManager: Changing view acls groups to: 
+26/12/01 23:36:22 INFO SecurityManager: Changing modify acls groups to: 
+26/12/01 23:36:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/01 23:36:22 INFO Utils: Successfully started service 'sparkDriver' on port 38295.
+26/12/01 23:36:22 INFO SparkEnv: Registering MapOutputTracker
+26/12/01 23:36:22 INFO SparkEnv: Registering BlockManagerMaster
+26/12/01 23:36:22 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/01 23:36:22 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/01 23:36:22 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/01 23:36:22 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-9aa37013-0d9c-427a-9bb1-8a7c632109eb
+26/12/01 23:36:22 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/01 23:36:22 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/01 23:36:22 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/01 23:36:22 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/01 23:36:22 INFO Executor: Starting executor ID driver on host fc10b6ee6fbe
+26/12/01 23:36:22 INFO Executor: OS info Linux, 6.6.114.1-microsoft-standard-WSL2, amd64
+26/12/01 23:36:22 INFO Executor: Java version 11.0.33.1
+26/12/01 23:36:22 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/01 23:36:22 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@25260482 for default.
+26/12/01 23:36:22 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33683.
+26/12/01 23:36:22 INFO NettyBlockTransferService: Server created on fc10b6ee6fbe:33683
+26/12/01 23:36:22 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/01 23:36:22 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, fc10b6ee6fbe, 33683, None)
+26/12/01 23:36:22 INFO BlockManagerMasterEndpoint: Registering block manager fc10b6ee6fbe:33683 with 434.4 MiB RAM, BlockManagerId(driver, fc10b6ee6fbe, 33683, None)
+26/12/01 23:36:22 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, fc10b6ee6fbe, 33683, None)
+26/12/01 23:36:22 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, fc10b6ee6fbe, 33683, None)
+26/12/01 23:36:23 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/12/01 23:36:23 INFO SharedState: Warehouse path is 'file:/work/spark-warehouse'.
+26/12/01 23:36:24 INFO InMemoryFileIndex: It took 55 ms to list leaf files for 1 paths.
+26/12/01 23:36:24 INFO FileSourceStrategy: Pushed Filters: 
+26/12/01 23:36:24 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/01 23:36:25 INFO CodeGenerator: Code generated in 146.747537 ms
+26/12/01 23:36:25 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 199.3 KiB, free 434.2 MiB)
+26/12/01 23:36:25 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 434.2 MiB)
+26/12/01 23:36:25 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on fc10b6ee6fbe:33683 (size: 34.3 KiB, free: 434.4 MiB)
+26/12/01 23:36:25 INFO SparkContext: Created broadcast 0 from count at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:25 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/01 23:36:25 INFO DAGScheduler: Registering RDD 3 (count at NativeMethodAccessorImpl.java:0) as input to shuffle 0
+26/12/01 23:36:25 INFO DAGScheduler: Got map stage job 0 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:25 INFO DAGScheduler: Final stage: ShuffleMapStage 0 (count at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:25 INFO DAGScheduler: Parents of final stage: List()
+26/12/01 23:36:25 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:25 INFO DAGScheduler: Submitting ShuffleMapStage 0 (MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:25 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 17.8 KiB, free 434.2 MiB)
+26/12/01 23:36:25 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 8.7 KiB, free 434.1 MiB)
+26/12/01 23:36:25 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on fc10b6ee6fbe:33683 (size: 8.7 KiB, free: 434.4 MiB)
+26/12/01 23:36:25 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:25 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 0 (MapPartitionsRDD[3] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:25 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/12/01 23:36:25 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 9600 bytes) 
+26/12/01 23:36:25 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/12/01 23:36:25 INFO CodeGenerator: Code generated in 13.985372 ms
+26/12/01 23:36:25 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/dados/logs/logs_exemplo.csv, range: 0-4757, partition values: [empty row]
+26/12/01 23:36:25 INFO CodeGenerator: Code generated in 9.07566 ms
+26/12/01 23:36:25 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 1971 bytes result sent to driver
+26/12/01 23:36:25 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 295 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:25 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/12/01 23:36:25 INFO DAGScheduler: ShuffleMapStage 0 (count at NativeMethodAccessorImpl.java:0) finished in 0.427 s
+26/12/01 23:36:25 INFO DAGScheduler: looking for newly runnable stages
+26/12/01 23:36:25 INFO DAGScheduler: running: Set()
+26/12/01 23:36:25 INFO DAGScheduler: waiting: Set()
+26/12/01 23:36:25 INFO DAGScheduler: failed: Set()
+26/12/01 23:36:26 INFO CodeGenerator: Code generated in 9.378412 ms
+26/12/01 23:36:26 INFO SparkContext: Starting job: count at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:26 INFO DAGScheduler: Got job 1 (count at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:26 INFO DAGScheduler: Final stage: ResultStage 2 (count at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:26 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 1)
+26/12/01 23:36:26 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:26 INFO DAGScheduler: Submitting ResultStage 2 (MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:26 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 12.5 KiB, free 434.1 MiB)
+26/12/01 23:36:26 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 434.1 MiB)
+26/12/01 23:36:26 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on fc10b6ee6fbe:33683 (size: 5.9 KiB, free: 434.4 MiB)
+26/12/01 23:36:26 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:26 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 2 (MapPartitionsRDD[6] at count at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:26 INFO TaskSchedulerImpl: Adding task set 2.0 with 1 tasks resource profile 0
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 1) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 8999 bytes) 
+26/12/01 23:36:26 INFO Executor: Running task 0.0 in stage 2.0 (TID 1)
+26/12/01 23:36:26 INFO ShuffleBlockFetcherIterator: Getting 1 (60.0 B) non-empty blocks including 1 (60.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 23:36:26 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 8 ms
+26/12/01 23:36:26 INFO CodeGenerator: Code generated in 8.928485 ms
+26/12/01 23:36:26 INFO Executor: Finished task 0.0 in stage 2.0 (TID 1). 4038 bytes result sent to driver
+26/12/01 23:36:26 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 1) in 68 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:26 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/12/01 23:36:26 INFO DAGScheduler: ResultStage 2 (count at NativeMethodAccessorImpl.java:0) finished in 0.084 s
+26/12/01 23:36:26 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/01 23:36:26 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: Stage finished
+26/12/01 23:36:26 INFO DAGScheduler: Job 1 finished: count at NativeMethodAccessorImpl.java:0, took 0.099194 s
+26/12/01 23:36:26 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:26 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:26 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:26 INFO CodeGenerator: Code generated in 12.357892 ms
+26/12/01 23:36:26 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:26 INFO DAGScheduler: Got job 2 (csv at NativeMethodAccessorImpl.java:0) with 12 output partitions
+26/12/01 23:36:26 INFO DAGScheduler: Final stage: ResultStage 3 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:26 INFO DAGScheduler: Parents of final stage: List()
+26/12/01 23:36:26 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:26 INFO DAGScheduler: Submitting ResultStage 3 (MapPartitionsRDD[13] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:26 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 214.0 KiB, free 433.9 MiB)
+26/12/01 23:36:26 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 78.0 KiB, free 433.8 MiB)
+26/12/01 23:36:26 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on fc10b6ee6fbe:33683 (size: 78.0 KiB, free: 434.3 MiB)
+26/12/01 23:36:26 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:26 INFO DAGScheduler: Submitting 12 missing tasks from ResultStage 3 (MapPartitionsRDD[13] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11))
+26/12/01 23:36:26 INFO TaskSchedulerImpl: Adding task set 3.0 with 12 tasks resource profile 0
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 2) (fc10b6ee6fbe, executor driver, partition 0, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 1.0 in stage 3.0 (TID 3) (fc10b6ee6fbe, executor driver, partition 1, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 2.0 in stage 3.0 (TID 4) (fc10b6ee6fbe, executor driver, partition 2, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 3.0 in stage 3.0 (TID 5) (fc10b6ee6fbe, executor driver, partition 3, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 4.0 in stage 3.0 (TID 6) (fc10b6ee6fbe, executor driver, partition 4, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 5.0 in stage 3.0 (TID 7) (fc10b6ee6fbe, executor driver, partition 5, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 6.0 in stage 3.0 (TID 8) (fc10b6ee6fbe, executor driver, partition 6, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 7.0 in stage 3.0 (TID 9) (fc10b6ee6fbe, executor driver, partition 7, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 8.0 in stage 3.0 (TID 10) (fc10b6ee6fbe, executor driver, partition 8, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 9.0 in stage 3.0 (TID 11) (fc10b6ee6fbe, executor driver, partition 9, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 10.0 in stage 3.0 (TID 12) (fc10b6ee6fbe, executor driver, partition 10, PROCESS_LOCAL, 8979 bytes) 
+26/12/01 23:36:26 INFO TaskSetManager: Starting task 11.0 in stage 3.0 (TID 13) (fc10b6ee6fbe, executor driver, partition 11, PROCESS_LOCAL, 9008 bytes) 
+26/12/01 23:36:26 INFO Executor: Running task 0.0 in stage 3.0 (TID 2)
+26/12/01 23:36:26 INFO Executor: Running task 1.0 in stage 3.0 (TID 3)
+26/12/01 23:36:26 INFO Executor: Running task 2.0 in stage 3.0 (TID 4)
+26/12/01 23:36:26 INFO Executor: Running task 4.0 in stage 3.0 (TID 6)
+26/12/01 23:36:26 INFO Executor: Running task 5.0 in stage 3.0 (TID 7)
+26/12/01 23:36:26 INFO Executor: Running task 3.0 in stage 3.0 (TID 5)
+26/12/01 23:36:26 INFO Executor: Running task 7.0 in stage 3.0 (TID 9)
+26/12/01 23:36:26 INFO Executor: Running task 6.0 in stage 3.0 (TID 8)
+26/12/01 23:36:26 INFO Executor: Running task 8.0 in stage 3.0 (TID 10)
+26/12/01 23:36:26 INFO Executor: Running task 10.0 in stage 3.0 (TID 12)
+26/12/01 23:36:26 INFO Executor: Running task 9.0 in stage 3.0 (TID 11)
+26/12/01 23:36:26 INFO Executor: Running task 11.0 in stage 3.0 (TID 13)
+26/12/01 23:36:26 INFO BlockManagerInfo: Removed broadcast_2_piece0 on fc10b6ee6fbe:33683 in memory (size: 5.9 KiB, free: 434.3 MiB)
+26/12/01 23:36:26 INFO BlockManagerInfo: Removed broadcast_1_piece0 on fc10b6ee6fbe:33683 in memory (size: 8.7 KiB, free: 434.3 MiB)
+26/12/01 23:36:26 INFO BlockManagerInfo: Removed broadcast_0_piece0 on fc10b6ee6fbe:33683 in memory (size: 34.3 KiB, free: 434.3 MiB)
+26/12/01 23:36:26 INFO CodeGenerator: Code generated in 10.550343 ms
+26/12/01 23:36:26 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:26 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:26 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 534, boot = 407, init = 127, finish = 0
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 540, boot = 414, init = 126, finish = 0
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 551, boot = 410, init = 141, finish = 0
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 552, boot = 422, init = 130, finish = 0
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 558, boot = 431, init = 127, finish = 0
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 568, boot = 418, init = 150, finish = 0
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000010_12
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000005_7
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000001_3
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000002_4
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 575, boot = 427, init = 148, finish = 0
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000008_10
+26/12/01 23:36:27 INFO Executor: Finished task 10.0 in stage 3.0 (TID 12). 2832 bytes result sent to driver
+26/12/01 23:36:27 INFO Executor: Finished task 5.0 in stage 3.0 (TID 7). 2832 bytes result sent to driver
+26/12/01 23:36:27 INFO Executor: Finished task 2.0 in stage 3.0 (TID 4). 2875 bytes result sent to driver
+26/12/01 23:36:27 INFO Executor: Finished task 8.0 in stage 3.0 (TID 10). 2832 bytes result sent to driver
+26/12/01 23:36:27 INFO Executor: Finished task 1.0 in stage 3.0 (TID 3). 2875 bytes result sent to driver
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000006_8
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000007_9
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 593, boot = 452, init = 141, finish = 0
+26/12/01 23:36:27 INFO Executor: Finished task 6.0 in stage 3.0 (TID 8). 2789 bytes result sent to driver
+26/12/01 23:36:27 INFO Executor: Finished task 7.0 in stage 3.0 (TID 9). 2832 bytes result sent to driver
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 600, boot = 457, init = 142, finish = 1
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000009_11
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000003_5
+26/12/01 23:36:27 INFO Executor: Finished task 9.0 in stage 3.0 (TID 11). 2832 bytes result sent to driver
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 2.0 in stage 3.0 (TID 4) in 758 ms on fc10b6ee6fbe (executor driver) (1/12)
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 576, boot = 437, init = 138, finish = 1
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 1.0 in stage 3.0 (TID 3) in 763 ms on fc10b6ee6fbe (executor driver) (2/12)
+26/12/01 23:36:27 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 37481
+26/12/01 23:36:27 INFO Executor: Finished task 3.0 in stage 3.0 (TID 5). 2789 bytes result sent to driver
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 6.0 in stage 3.0 (TID 8) in 761 ms on fc10b6ee6fbe (executor driver) (3/12)
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 5.0 in stage 3.0 (TID 7) in 764 ms on fc10b6ee6fbe (executor driver) (4/12)
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 7.0 in stage 3.0 (TID 9) in 763 ms on fc10b6ee6fbe (executor driver) (5/12)
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 10.0 in stage 3.0 (TID 12) in 762 ms on fc10b6ee6fbe (executor driver) (6/12)
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 8.0 in stage 3.0 (TID 10) in 764 ms on fc10b6ee6fbe (executor driver) (7/12)
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 9.0 in stage 3.0 (TID 11) in 765 ms on fc10b6ee6fbe (executor driver) (8/12)
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 618, boot = 447, init = 171, finish = 0
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 3.0 in stage 3.0 (TID 5) in 770 ms on fc10b6ee6fbe (executor driver) (9/12)
+26/12/01 23:36:27 INFO PythonRunner: Times: total = 639, boot = 466, init = 173, finish = 0
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: No need to commit output of task because needsTaskCommit=false: attempt_202612012336263285470383031675692_0003_m_000004_6
+26/12/01 23:36:27 INFO FileOutputCommitter: Saved output of task 'attempt_202612012336263285470383031675692_0003_m_000000_2' to hdfs://localhost:9000/saida/spark/Q1/_temporary/0/task_202612012336263285470383031675692_0003_m_000000
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: attempt_202612012336263285470383031675692_0003_m_000000_2: Committed. Elapsed time: 8 ms.
+26/12/01 23:36:27 INFO Executor: Finished task 4.0 in stage 3.0 (TID 6). 2789 bytes result sent to driver
+26/12/01 23:36:27 INFO Executor: Finished task 0.0 in stage 3.0 (TID 2). 2832 bytes result sent to driver
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 4.0 in stage 3.0 (TID 6) in 796 ms on fc10b6ee6fbe (executor driver) (10/12)
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 2) in 801 ms on fc10b6ee6fbe (executor driver) (11/12)
+26/12/01 23:36:27 INFO FileOutputCommitter: Saved output of task 'attempt_202612012336263285470383031675692_0003_m_000011_13' to hdfs://localhost:9000/saida/spark/Q1/_temporary/0/task_202612012336263285470383031675692_0003_m_000011
+26/12/01 23:36:27 INFO SparkHadoopMapRedUtil: attempt_202612012336263285470383031675692_0003_m_000011_13: Committed. Elapsed time: 5 ms.
+26/12/01 23:36:27 INFO Executor: Finished task 11.0 in stage 3.0 (TID 13). 2875 bytes result sent to driver
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 11.0 in stage 3.0 (TID 13) in 815 ms on fc10b6ee6fbe (executor driver) (12/12)
+26/12/01 23:36:27 INFO TaskSchedulerImpl: Removed TaskSet 3.0, whose tasks have all completed, from pool 
+26/12/01 23:36:27 INFO DAGScheduler: ResultStage 3 (csv at NativeMethodAccessorImpl.java:0) finished in 0.866 s
+26/12/01 23:36:27 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/01 23:36:27 INFO TaskSchedulerImpl: Killing all running tasks in stage 3: Stage finished
+26/12/01 23:36:27 INFO DAGScheduler: Job 2 finished: csv at NativeMethodAccessorImpl.java:0, took 0.878603 s
+26/12/01 23:36:27 INFO FileFormatWriter: Start to commit write Job 1c041e02-02be-4a3b-98ae-3cb518f0356a.
+26/12/01 23:36:27 INFO FileFormatWriter: Write Job 1c041e02-02be-4a3b-98ae-3cb518f0356a committed. Elapsed time: 27 ms.
+26/12/01 23:36:27 INFO FileFormatWriter: Finished processing stats for write job 1c041e02-02be-4a3b-98ae-3cb518f0356a.
+26/12/01 23:36:27 INFO FileSourceStrategy: Pushed Filters: 
+26/12/01 23:36:27 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/01 23:36:27 INFO CodeGenerator: Code generated in 34.406576 ms
+26/12/01 23:36:27 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 199.3 KiB, free 433.9 MiB)
+26/12/01 23:36:27 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 433.9 MiB)
+26/12/01 23:36:27 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on fc10b6ee6fbe:33683 (size: 34.3 KiB, free: 434.3 MiB)
+26/12/01 23:36:27 INFO SparkContext: Created broadcast 4 from csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:27 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/01 23:36:27 INFO DAGScheduler: Registering RDD 17 (csv at NativeMethodAccessorImpl.java:0) as input to shuffle 1
+26/12/01 23:36:27 INFO DAGScheduler: Got map stage job 3 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:27 INFO DAGScheduler: Final stage: ShuffleMapStage 4 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:27 INFO DAGScheduler: Parents of final stage: List()
+26/12/01 23:36:27 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:27 INFO DAGScheduler: Submitting ShuffleMapStage 4 (MapPartitionsRDD[17] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:27 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 38.7 KiB, free 433.8 MiB)
+26/12/01 23:36:27 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 18.3 KiB, free 433.8 MiB)
+26/12/01 23:36:27 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on fc10b6ee6fbe:33683 (size: 18.3 KiB, free: 434.3 MiB)
+26/12/01 23:36:27 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:27 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 4 (MapPartitionsRDD[17] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:27 INFO TaskSchedulerImpl: Adding task set 4.0 with 1 tasks resource profile 0
+26/12/01 23:36:27 INFO TaskSetManager: Starting task 0.0 in stage 4.0 (TID 14) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 9600 bytes) 
+26/12/01 23:36:27 INFO Executor: Running task 0.0 in stage 4.0 (TID 14)
+26/12/01 23:36:27 INFO CodeGenerator: Code generated in 21.189933 ms
+26/12/01 23:36:27 INFO CodeGenerator: Code generated in 7.825446 ms
+26/12/01 23:36:27 INFO BlockManagerInfo: Removed broadcast_3_piece0 on fc10b6ee6fbe:33683 in memory (size: 78.0 KiB, free: 434.3 MiB)
+26/12/01 23:36:27 INFO CodeGenerator: Code generated in 14.10653 ms
+26/12/01 23:36:27 INFO CodeGenerator: Code generated in 5.0174 ms
+26/12/01 23:36:27 INFO CodeGenerator: Code generated in 5.201328 ms
+26/12/01 23:36:27 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/dados/logs/logs_exemplo.csv, range: 0-4757, partition values: [empty row]
+26/12/01 23:36:27 INFO Executor: Finished task 0.0 in stage 4.0 (TID 14). 2765 bytes result sent to driver
+26/12/01 23:36:27 INFO TaskSetManager: Finished task 0.0 in stage 4.0 (TID 14) in 143 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:27 INFO TaskSchedulerImpl: Removed TaskSet 4.0, whose tasks have all completed, from pool 
+26/12/01 23:36:27 INFO DAGScheduler: ShuffleMapStage 4 (csv at NativeMethodAccessorImpl.java:0) finished in 0.158 s
+26/12/01 23:36:27 INFO DAGScheduler: looking for newly runnable stages
+26/12/01 23:36:27 INFO DAGScheduler: running: Set()
+26/12/01 23:36:27 INFO DAGScheduler: waiting: Set()
+26/12/01 23:36:27 INFO DAGScheduler: failed: Set()
+26/12/01 23:36:27 INFO ShufflePartitionsUtil: For shuffle(1), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:27 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/01 23:36:27 INFO CodeGenerator: Code generated in 10.291368 ms
+26/12/01 23:36:27 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:27 INFO DAGScheduler: Got job 4 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:27 INFO DAGScheduler: Final stage: ResultStage 6 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:27 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 5)
+26/12/01 23:36:27 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:27 INFO DAGScheduler: Submitting ResultStage 6 (MapPartitionsRDD[20] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:27 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 239.9 KiB, free 433.9 MiB)
+26/12/01 23:36:27 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 89.2 KiB, free 433.8 MiB)
+26/12/01 23:36:27 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on fc10b6ee6fbe:33683 (size: 89.2 KiB, free: 434.3 MiB)
+26/12/01 23:36:27 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:27 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 6 (MapPartitionsRDD[20] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:27 INFO TaskSchedulerImpl: Adding task set 6.0 with 1 tasks resource profile 0
+26/12/01 23:36:27 INFO TaskSetManager: Starting task 0.0 in stage 6.0 (TID 15) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 8999 bytes) 
+26/12/01 23:36:27 INFO Executor: Running task 0.0 in stage 6.0 (TID 15)
+26/12/01 23:36:27 INFO ShuffleBlockFetcherIterator: Getting 1 (824.0 B) non-empty blocks including 1 (824.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 23:36:27 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/01 23:36:27 INFO CodeGenerator: Code generated in 8.602174 ms
+26/12/01 23:36:27 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:27 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:27 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:28 INFO FileOutputCommitter: Saved output of task 'attempt_20261201233627225410647688323572_0006_m_000000_15' to hdfs://localhost:9000/saida/spark/Q2/_temporary/0/task_20261201233627225410647688323572_0006_m_000000
+26/12/01 23:36:28 INFO SparkHadoopMapRedUtil: attempt_20261201233627225410647688323572_0006_m_000000_15: Committed. Elapsed time: 4 ms.
+26/12/01 23:36:28 INFO Executor: Finished task 0.0 in stage 6.0 (TID 15). 6094 bytes result sent to driver
+26/12/01 23:36:28 INFO TaskSetManager: Finished task 0.0 in stage 6.0 (TID 15) in 463 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:28 INFO TaskSchedulerImpl: Removed TaskSet 6.0, whose tasks have all completed, from pool 
+26/12/01 23:36:28 INFO DAGScheduler: ResultStage 6 (csv at NativeMethodAccessorImpl.java:0) finished in 0.482 s
+26/12/01 23:36:28 INFO DAGScheduler: Job 4 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/01 23:36:28 INFO TaskSchedulerImpl: Killing all running tasks in stage 6: Stage finished
+26/12/01 23:36:28 INFO DAGScheduler: Job 4 finished: csv at NativeMethodAccessorImpl.java:0, took 0.490143 s
+26/12/01 23:36:28 INFO FileFormatWriter: Start to commit write Job 527f7e24-b430-48ad-b5aa-9714d1b033d8.
+26/12/01 23:36:28 INFO FileFormatWriter: Write Job 527f7e24-b430-48ad-b5aa-9714d1b033d8 committed. Elapsed time: 14 ms.
+26/12/01 23:36:28 INFO FileFormatWriter: Finished processing stats for write job 527f7e24-b430-48ad-b5aa-9714d1b033d8.
+26/12/01 23:36:28 INFO FileSourceStrategy: Pushed Filters: 
+26/12/01 23:36:28 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 199.3 KiB, free 433.6 MiB)
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 433.6 MiB)
+26/12/01 23:36:28 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on fc10b6ee6fbe:33683 (size: 34.3 KiB, free: 434.2 MiB)
+26/12/01 23:36:28 INFO SparkContext: Created broadcast 7 from csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:28 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/01 23:36:28 INFO DAGScheduler: Registering RDD 24 (csv at NativeMethodAccessorImpl.java:0) as input to shuffle 2
+26/12/01 23:36:28 INFO DAGScheduler: Got map stage job 5 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:28 INFO DAGScheduler: Final stage: ShuffleMapStage 7 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:28 INFO DAGScheduler: Parents of final stage: List()
+26/12/01 23:36:28 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:28 INFO DAGScheduler: Submitting ShuffleMapStage 7 (MapPartitionsRDD[24] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 38.8 KiB, free 433.5 MiB)
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 18.3 KiB, free 433.5 MiB)
+26/12/01 23:36:28 INFO BlockManagerInfo: Added broadcast_8_piece0 in memory on fc10b6ee6fbe:33683 (size: 18.3 KiB, free: 434.2 MiB)
+26/12/01 23:36:28 INFO SparkContext: Created broadcast 8 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:28 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 7 (MapPartitionsRDD[24] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:28 INFO TaskSchedulerImpl: Adding task set 7.0 with 1 tasks resource profile 0
+26/12/01 23:36:28 INFO TaskSetManager: Starting task 0.0 in stage 7.0 (TID 16) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 9600 bytes) 
+26/12/01 23:36:28 INFO Executor: Running task 0.0 in stage 7.0 (TID 16)
+26/12/01 23:36:28 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/dados/logs/logs_exemplo.csv, range: 0-4757, partition values: [empty row]
+26/12/01 23:36:28 INFO Executor: Finished task 0.0 in stage 7.0 (TID 16). 2722 bytes result sent to driver
+26/12/01 23:36:28 INFO TaskSetManager: Finished task 0.0 in stage 7.0 (TID 16) in 36 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:28 INFO TaskSchedulerImpl: Removed TaskSet 7.0, whose tasks have all completed, from pool 
+26/12/01 23:36:28 INFO DAGScheduler: ShuffleMapStage 7 (csv at NativeMethodAccessorImpl.java:0) finished in 0.044 s
+26/12/01 23:36:28 INFO DAGScheduler: looking for newly runnable stages
+26/12/01 23:36:28 INFO DAGScheduler: running: Set()
+26/12/01 23:36:28 INFO DAGScheduler: waiting: Set()
+26/12/01 23:36:28 INFO DAGScheduler: failed: Set()
+26/12/01 23:36:28 INFO ShufflePartitionsUtil: For shuffle(2), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/01 23:36:28 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:28 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:28 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:28 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/01 23:36:28 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:28 INFO DAGScheduler: Got job 6 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:28 INFO DAGScheduler: Final stage: ResultStage 9 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:28 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 8)
+26/12/01 23:36:28 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:28 INFO DAGScheduler: Submitting ResultStage 9 (MapPartitionsRDD[27] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 239.9 KiB, free 433.3 MiB)
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 89.2 KiB, free 433.2 MiB)
+26/12/01 23:36:28 INFO BlockManagerInfo: Added broadcast_9_piece0 in memory on fc10b6ee6fbe:33683 (size: 89.2 KiB, free: 434.1 MiB)
+26/12/01 23:36:28 INFO SparkContext: Created broadcast 9 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:28 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 9 (MapPartitionsRDD[27] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:28 INFO TaskSchedulerImpl: Adding task set 9.0 with 1 tasks resource profile 0
+26/12/01 23:36:28 INFO TaskSetManager: Starting task 0.0 in stage 9.0 (TID 17) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 8999 bytes) 
+26/12/01 23:36:28 INFO Executor: Running task 0.0 in stage 9.0 (TID 17)
+26/12/01 23:36:28 INFO ShuffleBlockFetcherIterator: Getting 1 (360.0 B) non-empty blocks including 1 (360.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 23:36:28 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/01 23:36:28 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:28 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:28 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:28 INFO FileOutputCommitter: Saved output of task 'attempt_202612012336287932683364381524584_0009_m_000000_17' to hdfs://localhost:9000/saida/spark/Q3/_temporary/0/task_202612012336287932683364381524584_0009_m_000000
+26/12/01 23:36:28 INFO SparkHadoopMapRedUtil: attempt_202612012336287932683364381524584_0009_m_000000_17: Committed. Elapsed time: 4 ms.
+26/12/01 23:36:28 INFO Executor: Finished task 0.0 in stage 9.0 (TID 17). 6137 bytes result sent to driver
+26/12/01 23:36:28 INFO TaskSetManager: Finished task 0.0 in stage 9.0 (TID 17) in 451 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:28 INFO TaskSchedulerImpl: Removed TaskSet 9.0, whose tasks have all completed, from pool 
+26/12/01 23:36:28 INFO DAGScheduler: ResultStage 9 (csv at NativeMethodAccessorImpl.java:0) finished in 0.477 s
+26/12/01 23:36:28 INFO DAGScheduler: Job 6 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/01 23:36:28 INFO TaskSchedulerImpl: Killing all running tasks in stage 9: Stage finished
+26/12/01 23:36:28 INFO DAGScheduler: Job 6 finished: csv at NativeMethodAccessorImpl.java:0, took 0.484415 s
+26/12/01 23:36:28 INFO FileFormatWriter: Start to commit write Job efa2312a-f7fd-4b24-ba77-290fc6b5d0db.
+26/12/01 23:36:28 INFO FileFormatWriter: Write Job efa2312a-f7fd-4b24-ba77-290fc6b5d0db committed. Elapsed time: 15 ms.
+26/12/01 23:36:28 INFO FileFormatWriter: Finished processing stats for write job efa2312a-f7fd-4b24-ba77-290fc6b5d0db.
+26/12/01 23:36:28 INFO FileSourceStrategy: Pushed Filters: 
+26/12/01 23:36:28 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/01 23:36:28 INFO CodeGenerator: Code generated in 23.348961 ms
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 199.3 KiB, free 433.0 MiB)
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 433.0 MiB)
+26/12/01 23:36:28 INFO BlockManagerInfo: Added broadcast_10_piece0 in memory on fc10b6ee6fbe:33683 (size: 34.3 KiB, free: 434.1 MiB)
+26/12/01 23:36:28 INFO SparkContext: Created broadcast 10 from csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:28 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/01 23:36:28 INFO DAGScheduler: Registering RDD 31 (csv at NativeMethodAccessorImpl.java:0) as input to shuffle 3
+26/12/01 23:36:28 INFO DAGScheduler: Got map stage job 7 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:28 INFO DAGScheduler: Final stage: ShuffleMapStage 10 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:28 INFO DAGScheduler: Parents of final stage: List()
+26/12/01 23:36:28 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:28 INFO DAGScheduler: Submitting ShuffleMapStage 10 (MapPartitionsRDD[31] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 41.2 KiB, free 432.9 MiB)
+26/12/01 23:36:28 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 19.2 KiB, free 432.9 MiB)
+26/12/01 23:36:28 INFO BlockManagerInfo: Added broadcast_11_piece0 in memory on fc10b6ee6fbe:33683 (size: 19.2 KiB, free: 434.1 MiB)
+26/12/01 23:36:28 INFO SparkContext: Created broadcast 11 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:28 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 10 (MapPartitionsRDD[31] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:28 INFO TaskSchedulerImpl: Adding task set 10.0 with 1 tasks resource profile 0
+26/12/01 23:36:28 INFO TaskSetManager: Starting task 0.0 in stage 10.0 (TID 18) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 9600 bytes) 
+26/12/01 23:36:28 INFO Executor: Running task 0.0 in stage 10.0 (TID 18)
+26/12/01 23:36:28 INFO CodeGenerator: Code generated in 30.730716 ms
+26/12/01 23:36:28 INFO CodeGenerator: Code generated in 5.487517 ms
+26/12/01 23:36:28 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/dados/logs/logs_exemplo.csv, range: 0-4757, partition values: [empty row]
+26/12/01 23:36:28 INFO CodeGenerator: Code generated in 4.839474 ms
+26/12/01 23:36:29 INFO Executor: Finished task 0.0 in stage 10.0 (TID 18). 2722 bytes result sent to driver
+26/12/01 23:36:29 INFO TaskSetManager: Finished task 0.0 in stage 10.0 (TID 18) in 88 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Removed TaskSet 10.0, whose tasks have all completed, from pool 
+26/12/01 23:36:29 INFO DAGScheduler: ShuffleMapStage 10 (csv at NativeMethodAccessorImpl.java:0) finished in 0.097 s
+26/12/01 23:36:29 INFO DAGScheduler: looking for newly runnable stages
+26/12/01 23:36:29 INFO DAGScheduler: running: Set()
+26/12/01 23:36:29 INFO DAGScheduler: waiting: Set()
+26/12/01 23:36:29 INFO DAGScheduler: failed: Set()
+26/12/01 23:36:29 INFO ShufflePartitionsUtil: For shuffle(3), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/01 23:36:29 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:29 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:29 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:29 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/01 23:36:29 INFO CodeGenerator: Code generated in 11.507804 ms
+26/12/01 23:36:29 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:29 INFO DAGScheduler: Got job 8 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:29 INFO DAGScheduler: Final stage: ResultStage 12 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:29 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 11)
+26/12/01 23:36:29 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:29 INFO DAGScheduler: Submitting ResultStage 12 (MapPartitionsRDD[34] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:29 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 242.6 KiB, free 432.7 MiB)
+26/12/01 23:36:29 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 90.3 KiB, free 432.6 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Added broadcast_12_piece0 in memory on fc10b6ee6fbe:33683 (size: 90.3 KiB, free: 434.0 MiB)
+26/12/01 23:36:29 INFO SparkContext: Created broadcast 12 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:29 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 12 (MapPartitionsRDD[34] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Adding task set 12.0 with 1 tasks resource profile 0
+26/12/01 23:36:29 INFO TaskSetManager: Starting task 0.0 in stage 12.0 (TID 19) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 8999 bytes) 
+26/12/01 23:36:29 INFO Executor: Running task 0.0 in stage 12.0 (TID 19)
+26/12/01 23:36:29 INFO ShuffleBlockFetcherIterator: Getting 1 (509.0 B) non-empty blocks including 1 (509.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 23:36:29 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/01 23:36:29 INFO CodeGenerator: Code generated in 8.99429 ms
+26/12/01 23:36:29 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:29 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:29 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:29 INFO FileOutputCommitter: Saved output of task 'attempt_202612012336293499335800718255096_0012_m_000000_19' to hdfs://localhost:9000/saida/spark/Q4/_temporary/0/task_202612012336293499335800718255096_0012_m_000000
+26/12/01 23:36:29 INFO SparkHadoopMapRedUtil: attempt_202612012336293499335800718255096_0012_m_000000_19: Committed. Elapsed time: 5 ms.
+26/12/01 23:36:29 INFO Executor: Finished task 0.0 in stage 12.0 (TID 19). 6094 bytes result sent to driver
+26/12/01 23:36:29 INFO TaskSetManager: Finished task 0.0 in stage 12.0 (TID 19) in 65 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Removed TaskSet 12.0, whose tasks have all completed, from pool 
+26/12/01 23:36:29 INFO DAGScheduler: ResultStage 12 (csv at NativeMethodAccessorImpl.java:0) finished in 0.081 s
+26/12/01 23:36:29 INFO DAGScheduler: Job 8 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Killing all running tasks in stage 12: Stage finished
+26/12/01 23:36:29 INFO DAGScheduler: Job 8 finished: csv at NativeMethodAccessorImpl.java:0, took 0.089417 s
+26/12/01 23:36:29 INFO FileFormatWriter: Start to commit write Job 3d9b1f76-708f-41cf-9e40-debf2e885e55.
+26/12/01 23:36:29 INFO FileFormatWriter: Write Job 3d9b1f76-708f-41cf-9e40-debf2e885e55 committed. Elapsed time: 16 ms.
+26/12/01 23:36:29 INFO FileFormatWriter: Finished processing stats for write job 3d9b1f76-708f-41cf-9e40-debf2e885e55.
+26/12/01 23:36:29 INFO FileSourceStrategy: Pushed Filters: 
+26/12/01 23:36:29 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/01 23:36:29 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 199.3 KiB, free 432.4 MiB)
+26/12/01 23:36:29 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 432.3 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Added broadcast_13_piece0 in memory on fc10b6ee6fbe:33683 (size: 34.3 KiB, free: 433.9 MiB)
+26/12/01 23:36:29 INFO SparkContext: Created broadcast 13 from csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:29 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/01 23:36:29 INFO DAGScheduler: Registering RDD 38 (csv at NativeMethodAccessorImpl.java:0) as input to shuffle 4
+26/12/01 23:36:29 INFO DAGScheduler: Got map stage job 9 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:29 INFO DAGScheduler: Final stage: ShuffleMapStage 13 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:29 INFO DAGScheduler: Parents of final stage: List()
+26/12/01 23:36:29 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:29 INFO DAGScheduler: Submitting ShuffleMapStage 13 (MapPartitionsRDD[38] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:29 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 38.8 KiB, free 432.3 MiB)
+26/12/01 23:36:29 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 18.3 KiB, free 432.3 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Added broadcast_14_piece0 in memory on fc10b6ee6fbe:33683 (size: 18.3 KiB, free: 433.9 MiB)
+26/12/01 23:36:29 INFO SparkContext: Created broadcast 14 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_5_piece0 on fc10b6ee6fbe:33683 in memory (size: 18.3 KiB, free: 433.9 MiB)
+26/12/01 23:36:29 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 13 (MapPartitionsRDD[38] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Adding task set 13.0 with 1 tasks resource profile 0
+26/12/01 23:36:29 INFO TaskSetManager: Starting task 0.0 in stage 13.0 (TID 20) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 9600 bytes) 
+26/12/01 23:36:29 INFO Executor: Running task 0.0 in stage 13.0 (TID 20)
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_12_piece0 on fc10b6ee6fbe:33683 in memory (size: 90.3 KiB, free: 434.0 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_6_piece0 on fc10b6ee6fbe:33683 in memory (size: 89.2 KiB, free: 434.1 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_11_piece0 on fc10b6ee6fbe:33683 in memory (size: 19.2 KiB, free: 434.1 MiB)
+26/12/01 23:36:29 INFO FileScanRDD: Reading File path: hdfs://localhost:9000/dados/logs/logs_exemplo.csv, range: 0-4757, partition values: [empty row]
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_10_piece0 on fc10b6ee6fbe:33683 in memory (size: 34.3 KiB, free: 434.2 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_4_piece0 on fc10b6ee6fbe:33683 in memory (size: 34.3 KiB, free: 434.2 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_7_piece0 on fc10b6ee6fbe:33683 in memory (size: 34.3 KiB, free: 434.2 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_9_piece0 on fc10b6ee6fbe:33683 in memory (size: 89.2 KiB, free: 434.3 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Removed broadcast_8_piece0 on fc10b6ee6fbe:33683 in memory (size: 18.3 KiB, free: 434.3 MiB)
+26/12/01 23:36:29 INFO Executor: Finished task 0.0 in stage 13.0 (TID 20). 2722 bytes result sent to driver
+26/12/01 23:36:29 INFO TaskSetManager: Finished task 0.0 in stage 13.0 (TID 20) in 47 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Removed TaskSet 13.0, whose tasks have all completed, from pool 
+26/12/01 23:36:29 INFO DAGScheduler: ShuffleMapStage 13 (csv at NativeMethodAccessorImpl.java:0) finished in 0.066 s
+26/12/01 23:36:29 INFO DAGScheduler: looking for newly runnable stages
+26/12/01 23:36:29 INFO DAGScheduler: running: Set()
+26/12/01 23:36:29 INFO DAGScheduler: waiting: Set()
+26/12/01 23:36:29 INFO DAGScheduler: failed: Set()
+26/12/01 23:36:29 INFO ShufflePartitionsUtil: For shuffle(4), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/01 23:36:29 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:29 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:29 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:29 INFO CodeGenerator: Code generated in 9.101208 ms
+26/12/01 23:36:29 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/01 23:36:29 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/12/01 23:36:29 INFO DAGScheduler: Got job 10 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/01 23:36:29 INFO DAGScheduler: Final stage: ResultStage 15 (csv at NativeMethodAccessorImpl.java:0)
+26/12/01 23:36:29 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 14)
+26/12/01 23:36:29 INFO DAGScheduler: Missing parents: List()
+26/12/01 23:36:29 INFO DAGScheduler: Submitting ResultStage 15 (MapPartitionsRDD[43] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/01 23:36:29 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 244.2 KiB, free 433.9 MiB)
+26/12/01 23:36:29 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 91.1 KiB, free 433.8 MiB)
+26/12/01 23:36:29 INFO BlockManagerInfo: Added broadcast_15_piece0 in memory on fc10b6ee6fbe:33683 (size: 91.1 KiB, free: 434.3 MiB)
+26/12/01 23:36:29 INFO SparkContext: Created broadcast 15 from broadcast at DAGScheduler.scala:1585
+26/12/01 23:36:29 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 15 (MapPartitionsRDD[43] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Adding task set 15.0 with 1 tasks resource profile 0
+26/12/01 23:36:29 INFO TaskSetManager: Starting task 0.0 in stage 15.0 (TID 21) (fc10b6ee6fbe, executor driver, partition 0, NODE_LOCAL, 9275 bytes) 
+26/12/01 23:36:29 INFO Executor: Running task 0.0 in stage 15.0 (TID 21)
+26/12/01 23:36:29 INFO CodeGenerator: Code generated in 6.974786 ms
+26/12/01 23:36:29 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/01 23:36:29 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/01 23:36:29 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+26/12/01 23:36:29 INFO ShuffleBlockFetcherIterator: Getting 1 (482.0 B) non-empty blocks including 1 (482.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/01 23:36:29 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 1 ms
+26/12/01 23:36:29 INFO FileOutputCommitter: Saved output of task 'attempt_202612012336295943170653129068728_0015_m_000000_21' to hdfs://localhost:9000/saida/spark/Q5/_temporary/0/task_202612012336295943170653129068728_0015_m_000000
+26/12/01 23:36:29 INFO SparkHadoopMapRedUtil: attempt_202612012336295943170653129068728_0015_m_000000_21: Committed. Elapsed time: 3 ms.
+26/12/01 23:36:29 INFO Executor: Finished task 0.0 in stage 15.0 (TID 21). 7214 bytes result sent to driver
+26/12/01 23:36:29 INFO TaskSetManager: Finished task 0.0 in stage 15.0 (TID 21) in 497 ms on fc10b6ee6fbe (executor driver) (1/1)
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Removed TaskSet 15.0, whose tasks have all completed, from pool 
+26/12/01 23:36:29 INFO DAGScheduler: ResultStage 15 (csv at NativeMethodAccessorImpl.java:0) finished in 0.519 s
+26/12/01 23:36:29 INFO DAGScheduler: Job 10 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/01 23:36:29 INFO TaskSchedulerImpl: Killing all running tasks in stage 15: Stage finished
+26/12/01 23:36:29 INFO DAGScheduler: Job 10 finished: csv at NativeMethodAccessorImpl.java:0, took 0.524647 s
+26/12/01 23:36:29 INFO FileFormatWriter: Start to commit write Job 84b213d1-82a4-402b-bcc4-2b266caa85f0.
+26/12/01 23:36:29 INFO FileFormatWriter: Write Job 84b213d1-82a4-402b-bcc4-2b266caa85f0 committed. Elapsed time: 12 ms.
+26/12/01 23:36:29 INFO FileFormatWriter: Finished processing stats for write job 84b213d1-82a4-402b-bcc4-2b266caa85f0.
+26/12/01 23:36:29 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/12/01 23:36:29 INFO SparkUI: Stopped Spark web UI at http://fc10b6ee6fbe:4040
+26/12/01 23:36:29 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/01 23:36:29 INFO MemoryStore: MemoryStore cleared
+26/12/01 23:36:29 INFO BlockManager: BlockManager stopped
+26/12/01 23:36:29 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/12/01 23:36:29 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/01 23:36:29 INFO SparkContext: Successfully stopped SparkContext
+26/12/01 23:36:30 INFO ShutdownHookManager: Shutdown hook called
+26/12/01 23:36:30 INFO ShutdownHookManager: Deleting directory /tmp/spark-c0763955-7fb1-4cc8-869c-9d0a77f0bbac/pyspark-250fa4bb-4ec0-4a32-b1ad-6dcd36c29b4a
+26/12/01 23:36:30 INFO ShutdownHookManager: Deleting directory /tmp/spark-c0763955-7fb1-4cc8-869c-9d0a77f0bbac
+26/12/01 23:36:30 INFO ShutdownHookManager: Deleting directory /tmp/spark-3ba63d44-510e-42b0-a73d-ff717709acd8

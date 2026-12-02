@@ -1,1 +1,7 @@
 ignore/
+hands-on/data/
+hands-on/hadoop/build/
+*.jar
+entrega.tgz
+hands-on/report.tex
+hands-on/report.pdf
